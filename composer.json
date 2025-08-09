@@ -1,0 +1,20 @@
+{
+    "name": "rovshan/todo-app",
+    "description": "Simple TODO APP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\Core\\": "app/Core/",
+            "App\\Controllers\\": "app/Controllers/",
+            "App\\Models\\": "app/Models/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Rovshan Zeynalov"
+        }
+    ],
+    "require": {
+        "nesbot/carbon": "^3.10"
+    }
+}
